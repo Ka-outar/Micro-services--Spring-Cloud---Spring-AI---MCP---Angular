@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Donnees locales des services (H2 fichier)
+data/
+*.log
+.env

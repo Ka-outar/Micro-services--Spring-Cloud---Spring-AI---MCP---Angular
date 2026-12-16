@@ -33,6 +33,8 @@ import java.util.Map;
 public class TelegramBot extends TelegramLongPollingBot {
     @Value("${telegram.token}")
     private String telegramBotToken;
+    @Value("${telegram.username:ENSETAIBot}")
+    private String telegramBotUsername;
     private static final Logger log = LoggerFactory.getLogger(TelegramBot.class);
     private static final String WELCOME = """
             Bienvenue sur l'assistant E-Bank.
@@ -122,7 +124,7 @@ public class TelegramBot extends TelegramLongPollingBot {
 
     @Override
     public String getBotUsername() {
-        return "ENSETAIBot";
+        return telegramBotUsername;
     }
 
     @Override

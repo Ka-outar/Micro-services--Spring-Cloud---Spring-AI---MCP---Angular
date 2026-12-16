@@ -189,7 +189,7 @@ Une fois ajoutées au dossier `docs/screenshots/`, elles s'affichent ci-dessous.
 ## 7. Choix techniques et limites
 
 - Bases H2 en mode fichier (`./data/`), une par service (`credit-db`, `notification-db`) : les données survivent au redémarrage.
-- Un seul monétaire : MAD. Règles : montant 1 000 à 1 000 000, durée 6 à 360 mois (mêmes règles pour les deux canaux).
+- Une seule devise : MAD. Règles : montant 1 000 à 1 000 000, durée 6 à 360 mois (mêmes règles pour les deux canaux).
 - La confirmation Telegram est portée par le dialogue (prompt système + outil `submit_credit_request` qui exige `confirmed=true`).
 - Les secrets (clé OpenAI, tokens) ne sont jamais committés : variables d'environnement.
 - Pistes d'amélioration : pattern outbox pour Kafka, client OAuth2 (client credentials) pour les appels du bot, tests d'intégration avec Testcontainers.

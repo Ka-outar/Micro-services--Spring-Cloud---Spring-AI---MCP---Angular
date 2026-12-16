@@ -30,3 +30,15 @@ services:
     environment:
       KAFKA_CLUSTERS_0_NAME: ebank
       KAFKA_CLUSTERS_0_BOOTSTRAPSERVERS: kafka:29092
+
+  keycloak:
+    image: quay.io/keycloak/keycloak:26.0.7
+    container_name: ebank-keycloak
+    command: start-dev --import-realm
+    ports:
+      - "8180:8080"
+    environment:
+      KC_BOOTSTRAP_ADMIN_USERNAME: admin
+      KC_BOOTSTRAP_ADMIN_PASSWORD: admin
+    volumes:
+      - ./keycloak/realm-ebank.json:/opt/keycloak/data/import/realm-ebank.json:ro

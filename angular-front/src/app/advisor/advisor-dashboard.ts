@@ -42,7 +42,7 @@ import {CHANNEL_LABELS, Dashboard, DepositChannel, errorMessage} from '../model/
         <p class="text-secondary mb-1">{{ d.total }} demande(s) sur la période, tous canaux confondus :</p>
         <ul>
           @for (c of channels; track c) {
-            <li>{{ channelLabel[c] }} : {{ d.byChannel[c] ?? 0 }}</li>
+            <li>{{ channelLabel[c] }} : {{ d.byChannel[c] }}</li>
           }
         </ul>
       }

@@ -161,30 +161,7 @@ Swagger : http://localhost:8059/swagger-ui.html (bouton Authorize : coller le to
    L'outil MCP `list_my_credit_requests` renvoie le statut de **ses propres** demandes uniquement
    (le `chatId` est injecté par le bot, pas choisi par le modèle).
 
-## 6. Captures d'écran
 
-Les images attendues sont listées dans [docs/screenshots/README.md](docs/screenshots/README.md).
-Une fois ajoutées au dossier `docs/screenshots/`, elles s'affichent ci-dessous.
-
-| Scénario | Capture |
-|---|---|
-| Keycloak : realm et comptes | ![](docs/screenshots/01-keycloak-realm-utilisateurs.png) |
-| Dépôt depuis Angular | ![](docs/screenshots/02-angular-depot-reference.png) |
-| Association Telegram | ![](docs/screenshots/03-angular-association-telegram.png) |
-| Dépôt depuis Telegram (récapitulatif, confirmation, référence) | ![](docs/screenshots/04-telegram-depot-confirmation.png) |
-| Mes demandes (deux canaux) | ![](docs/screenshots/05-client-mes-demandes-deux-canaux.png) |
-| Conseiller : liste des deux demandes | ![](docs/screenshots/06-conseiller-liste-demandes.png) |
-| Conseiller : traitement de la demande Telegram | ![](docs/screenshots/07-conseiller-decision-telegram.png) |
-| Tableau de bord mis à jour | ![](docs/screenshots/08-conseiller-dashboard.png) |
-| Statut mis à jour côté client | ![](docs/screenshots/09-client-statut-mis-a-jour.png) |
-| 403 : demande d'un autre client | ![](docs/screenshots/10-droits-autre-client-403.png) |
-| 403 : tableau de bord et décision refusés à un client | ![](docs/screenshots/11-droits-dashboard-decision-403.png) |
-| Telegram interrompu : aucune demande créée | ![](docs/screenshots/12-telegram-interrompu-aucune-demande.png) |
-| Kafka UI : topics et clé = référence | ![](docs/screenshots/13-kafka-ui-messages.png) |
-| Notification après redémarrage du consommateur | ![](docs/screenshots/14-notification-apres-redemarrage.png) |
-| Rejeu : aucun doublon | ![](docs/screenshots/15-rejeu-aucun-doublon.png) |
-| Extension : suivi via Telegram | ![](docs/screenshots/16-extension-suivi-telegram.png) |
-| Résultat du script de scénarios | ![](docs/screenshots/17-script-scenarios-pass.png) |
 
 ## 7. Choix techniques et limites
 
